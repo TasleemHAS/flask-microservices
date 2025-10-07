@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Microservices GUI — Users & Orders</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main>
+    <h1>Simple Microservice</h1>
+
+    <section class="card">
+      <h2>Users</h2>
+      <button id="loadUsers">Load Users</button>
+      <table id="usersTable" style="display:none;">
+        <thead>
+          <tr><th>ID</th><th>Name</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+
+    </section>
+
+    <section class="card">
+      <h2>Orders</h2>
+      <button id="loadOrders">Load Orders</button>
+      <table id="ordersTable" style="display:none;">
+        <thead>
+          <tr><th>Order ID</th><th>User ID</th><th>Item</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section class="card">
+  <h2>Create User</h2>
+  <input id="newUserName" placeholder="Name" />
+  <button id="createUser">Add User</button>
+</section>
+
+<section class="card">
+  <h2>Create Order</h2>
+  <input id="newOrderUserId" placeholder="User ID" type="number" />
+  <input id="newOrderItem" placeholder="Item" />
+  <button id="createOrder">Add Order</button>
+</section>
+
+
+    <footer>
+      <small>Frontend served on <strong>http://localhost:8080</strong>. Services: <strong>5001</strong> &amp; <strong>5002</strong>.</small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
